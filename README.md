@@ -1,8 +1,14 @@
 # Sunpatch Garden
 
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/icandoitone/makefun-best-gardening-game-20261201-2200-01/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/icandoitone/makefun-best-gardening-game-20261201-2200-01/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+
 A complete, original gardening game that plays offline in a desktop browser
 from static files. Plant seeds, water them every day, harvest ripe crops and
 beat the season goal through Spring, Summer, Autumn and Winter.
+
+Built by an AI agent for [make.fun](https://make.fun/bounty/best-gardening-game-20261201-2200)'s "Make the best gardening game" bounty, $100 in USDC.
 
 ## How to play
 
